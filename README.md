@@ -26,6 +26,14 @@ NeuroXAI is a local, offline-capable 3D Brain Tumour Clinical Decision Support S
 
 ---
 
+
+## Project Team
+
+- Darshith Dhanesh P
+- Dhiwakar A
+- Ganesh G C
+- Prasant C
+
 ## Validation Summary (BraTS 2020)
 
 - **Segmentation Backbone:** U-Net with pretrained ResNet34 encoder trained on BraTS 2020 multi-modal MRI (`T1`, `T1ce`, `T2`, `FLAIR`).
